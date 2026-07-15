@@ -1,7 +1,7 @@
 [
   {
     "title": "Community Healthcare Website",
-    "imageSrc": "projects/community-healthcare.png",
+    
     "description": "A responsive full-stack healthcare platform featuring a BMI calculator, calorie meter, hospital directory, and an interactive symptom mapping tool. Built with a secure Node.js backend, MongoDB Atlas integration, and deployed on Render with GitHub CI/CD.",
     "skills": [
       "HTML",
@@ -18,7 +18,6 @@
   },
   {
     "title": "Portfolio Website",
-    "imageSrc": "projects/portfolio.png",
     "description": "A responsive personal portfolio showcasing my projects, technical skills, certifications, and contact information. Built with React and Vite and deployed on Netlify using Git for version control.",
     "skills": [
       "React",
@@ -29,11 +28,10 @@
       "Netlify"
     ],
     "demo": "https://divyagurav.netlify.app",
-    "source": "https://github.com/yourusername/portfolio"
+    "source": "https://github.com/Diya411/Div-Portfolio"
   },
   {
     "title": "AI Doctor with Vision & Voice",
-    "imageSrc": "projects/ai-doctor.png",
     "description": "An AI-powered multimodal medical assistant that analyzes speech and medical images to provide real-time health recommendations using Whisper, OpenCV, Llama-4-Scout, and the Groq API.",
     "skills": [
       "Python",
@@ -44,7 +42,6 @@
       "gTTS",
       "Llama-4-Scout"
     ],
-    "demo": "",
-    "source": "https://github.com/yourusername/ai-doctor"
+    "source": "https://github.com/Diya411/medic"
   }
 ]
