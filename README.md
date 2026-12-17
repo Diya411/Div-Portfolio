@@ -2,7 +2,7 @@
 
 A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. There is no framework, no build step and no dependencies apart from Google Fonts. Everything lives in one file.
 
-**Live site:** `[https://diya411.github.io/<Div-Portfolio>/](https://diya411.github.io/Div-Portfolio/)`
+**Live site:** [https://diya411.github.io/Div-Portfolio/](https://diya411.github.io/Div-Portfolio/)
 
 ## Sections
 
