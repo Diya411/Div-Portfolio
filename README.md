@@ -2,7 +2,7 @@
 
 A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. There is no framework, no build step and no dependencies apart from Google Fonts. Everything lives in one file.
 
-**Live site:** `https://diya411.github.io/<repo-name>/` (after you enable GitHub Pages, see below)
+**Live site:** `[https://diya411.github.io/<Div-Portfolio>/](https://diya411.github.io/Div-Portfolio/)`
 
 ## Sections
 
@@ -28,62 +28,6 @@ A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. T
 ├── index.html   # the whole site (HTML + CSS + JS)
 └── README.md
 ```
-
-If your file is named `portfolio.html`, rename it to `index.html` so GitHub Pages serves it as the home page.
-
-## Customising
-
-### Change colors and fonts
-
-All design tokens are at the top of the `<style>` block, in `:root` (light theme) and `[data-theme="dark"]` (dark theme). Both use the **same variable names**, so you only edit values.
-
-| Variable | Used for |
-| --- | --- |
-| `--bg` | Page background |
-| `--surface` | Cards, nav bar, tooltips |
-| `--text` | Main text (muted text is derived from it) |
-| `--accent` | Buttons, links, highlights |
-| `--font-display` | Headings and name |
-| `--font-body` | Body text |
-| `--font-script` | Handwritten "Hi, I'm" touch |
-
-If you change a font, also update the Google Fonts `<link>` in the `<head>`.
-
-### Add your CV link
-
-1. Upload your CV PDF to Google Drive and set sharing to **Anyone with the link**.
-2. Copy the file ID from the link. For `https://drive.google.com/file/d/ABC123/view`, the ID is `ABC123`.
-3. In the `<script>` section, set:
-
-   ```js
-   const CV_FILE_ID = "ABC123";
-   ```
-
-Both CV buttons (hero and contact) will open the file in Drive's viewer, which also has a download option.
-
-### Edit which projects a skill links to
-
-In the `<script>` section, edit the `skillGroups` list. Each skill maps to an array of project names. An empty array shows "Not tied to a specific project yet."
-
-```js
-"Python (Basic)": [VC, AI],
-```
-
-### Update projects, education and roles
-
-These are plain HTML blocks in the matching `<section>`. Edit the text directly.
-
-## Run locally
-
-Open `index.html` in any browser. No server is needed.
-
-## Deploy with GitHub Pages
-
-1. Push `index.html` and `README.md` to a GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After a minute, your site is live at `https://<username>.github.io/<repo-name>/`.
-
 ## Tech
 
 HTML5 · CSS3 (custom properties, grid, flexbox, keyframe animations) · vanilla JavaScript (`IntersectionObserver`, `localStorage`) · Google Fonts (Bricolage Grotesque, Literata, Caveat)
